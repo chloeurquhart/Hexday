@@ -1,12 +1,10 @@
-import Fastify, { type FastifyInstance } from "fastify";
 import type { HealthResponse } from "@hexday/shared";
-
+import Fastify, { type FastifyInstance } from "fastify";
 
 export interface AppDependencies {
   /** Resolves true if the database answers, false if it doesn't. */
   checkDatabase: () => Promise<boolean>;
 }
-
 
 export function buildApp(deps: AppDependencies): FastifyInstance {
   const app = Fastify({ logger: true });
