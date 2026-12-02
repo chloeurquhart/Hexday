@@ -9,6 +9,8 @@ Sprint 0 planned ESLint + Prettier. The project uses TypeScript 7.0, the native 
 `typescript-eslint` (needed for ESLint to understand TypeScript) currently supports only
 TypeScript < 6.1, or a 7.1 beta, because TypeScript 7 no longer ships the JavaScript API it depends on.
 
+I discovered this when testing the setup before starting the task.
+
 ## Options considered
 
 1. **Downgrade to TypeScript 6** so ESLint works: a step backwards just to fit a tool.
