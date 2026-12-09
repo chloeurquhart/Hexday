@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
 import type { HealthResponse } from "@hexday/shared";
+import { useEffect, useState } from "react";
 
 type ConnectionState = "checking" | "connected" | "unavailable";
 
