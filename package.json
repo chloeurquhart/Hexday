@@ -15,11 +15,17 @@
     "check": "biome check .",
     "check:fix": "biome check --write .",
     "lint": "biome lint .",
-    "format": "biome format --write ."
+    "format": "biome format --write .",
+    "prepare": "husky"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@types/node": "^26.6.6",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
     "typescript": "^7.0.2"
+  },
+  "lint-staged": {
+    "*.{js,ts,tsx,json,jsonc,css,yaml,yml}": "biome check --write --no-errors-on-unmatched --files-ignore-unknown=true"
   }
 }

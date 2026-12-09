@@ -30,6 +30,14 @@ pnpm dev
 | `pnpm dev` | Runs the web app and API together, with hot reload |
 | `pnpm typecheck` | Type-checks every package |
 | `pnpm build` | Builds every package that has a build step |
+| `pnpm check` | Lints and checks formatting with Biome (`pnpm check:fix` to auto-fix) |
+
+## Code quality
+
+Every commit runs Biome on the staged files (via Husky + lint-staged):
+
+- Formatting and import order are fixed automatically.
+- Lint errors (e.g. `any`, a leftover `debugger`) block the commit until they're fixed.
 
 ## Local database
 
